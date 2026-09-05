@@ -7,7 +7,7 @@
 <body><div id="map"></div><script>
 const locations=__PAYLOAD__;
 const map=L.map("map",{center:[25.0,0.0],zoom:2,zoomControl:true,scrollWheelZoom:true});
-L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",{minZoom:0,maxZoom:20,subdomains:"abcd",attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'}).addTo(map);
+L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png?key=cb1_2xvq_1_bb78fb1269cd6ff43d5f2e74",{minZoom:0,maxZoom:20,subdomains:"abcd",attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'}).addTo(map);
 function icon(c){return L.AwesomeMarkers.icon({markerColor:c,iconColor:"white",icon:"circle",prefix:"fa"});}
 function popup(group){return '<div class="talk-popup"><b>'+group.location+'</b><br><br>'+group.events.map(e=>'<div class="talk-entry"><b>'+e.venue+'</b><br><i>'+e.title+'</i><br>'+e.date+' ('+e.type.toLowerCase()+')'+(e.video?'<br>'+e.video:'')+'</div>').join('')+'</div>';}
 locations.forEach(g=>L.marker([g.lat,g.lon],{icon:icon(g.colour),riseOnHover:true,title:g.location}).addTo(map).bindPopup(popup(g),{maxWidth:500,minWidth:350,maxHeight:340}));
