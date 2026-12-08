@@ -57,4 +57,8 @@
 56	"Analytic structure of the high-energy gravitational amplitude: multi-H diagrams and classical 5PM logarithms"	4
 57	"Gravitational amplitudes in the Regge limit: waveforms, shock waves and unitarity cuts"	3
 58	"Resummed energy loss in extreme-mass-ratio scattering using critical orbits"	4
-59	"Canonical Quantisation of Bound and Unbound WQFT"	3
+59	"Canonical Quantisation of Bound and Unbound WQFT"	4
+60	"David Trestini"	2
+61	"Benjamin Sauer"	2
+62	"Towards ultrarelativistic scattering near the light ring: asymptotic divergence of gravitational-wave fluxes"	3
+63	"Soft Factorisation of WQFT and the Spinning 4PM Magnusian"	3
