@@ -32,7 +32,7 @@ I am very excited about new applications of particle-physics tools to gravity, a
 
 ### 2026 — Nordita, Stockholm
 
-**Nordita programme main coordinator and organiser** (with Lucile Cangemi, Paolo Di Vecchia, Chris Kavanagh, Adam Pound and Geraint Pratten), *Amplitudes, Strong-Field Gravity, and Resummation*, Stockholm. Two-week programme including a PhD school and a workshop, with about 120 participants.
+**Nordita programme main coordinator and organiser** (with Lucile Cangemi, Paolo Di Vecchia, Chris Kavanagh, Adam Pound and Geraint Pratten), *Amplitudes, Strong-Field Gravity, and Resummation*, Stockholm (7 to 17 April). Two-week programme including a PhD school and a workshop, with about 120 participants.
 
 [Programme](https://indico.fysik.su.se/event/9143/overview){: .btn}
 [Nordita article](https://nordita.org/news-archive/news-2026/bringing-together-communities-to-improve-precision-in-gravitational-wave-modeling/){: .btn}
@@ -43,7 +43,7 @@ I am very excited about new applications of particle-physics tools to gravity, a
 
 ### 2025 — University of Southampton
 
-**Workshop organiser** (with Chris Kavanagh, Zach Nasipak, Jan Plefka and Adam Pound), *2nd Annual Workshop on Self-Force and Amplitudes*, Southampton. One week workshop with about 70 participants.
+**Workshop organiser** (with Chris Kavanagh, Zach Nasipak, Jan Plefka and Adam Pound), *2nd Annual Workshop on Self-Force and Amplitudes*, Southampton (9 to 12 September). One week workshop with about 70 participants.
 
 [Workshop](https://indico.cern.ch/event/1485758/){: .btn}
 
@@ -53,7 +53,7 @@ I am very excited about new applications of particle-physics tools to gravity, a
 
 ### 2024 — Higgs Centre, Edinburgh
 
-**Workshop main coordinator and organiser** (with Chris Kavanagh, Adam Pound and Mao Zeng), *Gravitational Self-Force and Scattering Amplitudes*, Edinburgh. One week workshop with about 40 participants.
+**Workshop main coordinator and organiser** (with Chris Kavanagh, Adam Pound and Mao Zeng), *Gravitational Self-Force and Scattering Amplitudes*, Edinburgh (19 to 22 March). One week workshop with about 40 participants.
 
 [Workshop](https://higgs.ph.ed.ac.uk/workshops/gravitational-self-force-and-scattering-amplitudes/){: .btn}
 
