@@ -10,7 +10,7 @@ I am very excited about new applications of particle-physics tools to gravity, a
 
 ### 2027 — GGI, Florence
 
-**GGI programme main coordinator and organiser** (with Béatrice Bonga, Rossella Gamba, Chris Kavanagh, Jan Plefka, Adam Pound and Piero Rettegno), *Synergies for Black-Hole Binaries: from Perturbative Techniques to Strong-Field Gravity*, Florence. Major international six-week programme, with five focused weeks and one conference week. The programme runs from 10 May to 18 June, with the conference from 31 May to 4 June.
+**GGI programme main coordinator and organiser** (with Béatrice Bonga, Rossella Gamba, Chris Kavanagh, Jan Plefka, Adam Pound and Piero Rettegno), *Synergies for Black-Hole Binaries: from Perturbative Techniques to Strong-Field Gravity*, Florence (10 May to 18 June). Major international six-week programme, with five focused weeks and one conference week (31 May to 4 June).
 
 [Programme](https://www.ggi.infn.it/single-workshop.php?id=573){: .btn}
 [Conference](https://www.ggi.infn.it/single-workshop.php?id=574){: .btn}
@@ -21,7 +21,7 @@ I am very excited about new applications of particle-physics tools to gravity, a
 
 ### 2027 — ICTP-SAIFR / Principia, São Paulo
 
-**ICTP-SAIFR programme organiser** (with Alexandre Le Tiec, Adam Pound, Chris Kavanagh and Riccardo Sturani), *All Roads Lead to Waveforms: GSF, PM, PN and All That*, São Paulo. Two-week programme including a PhD school and a workshop. The PhD school runs from 14 to 18 June, followed by the workshop from 21 to 25 June.
+**ICTP-SAIFR programme organiser** (with Alexandre Le Tiec, Adam Pound, Chris Kavanagh and Riccardo Sturani), *All Roads Lead to Waveforms: GSF, PM, PN and All That*, São Paulo. Two-week programme including a PhD school (14 to 18 June) and a workshop (21 to 25 June).
 
 [School](https://www.ictp-saifr.org/sarlw2027/){: .btn}
 [Workshop](https://www.ictp-saifr.org/warlw2027/){: .btn}
