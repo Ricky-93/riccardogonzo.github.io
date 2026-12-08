@@ -10,7 +10,7 @@ author_profile: true
 
 I am a theoretical physicist with over eight years of research experience spanning high-energy physics and general relativity. My work focuses on the analytical description of gravitational binary systems and their waveforms, combining tools from particle physics -- such as scattering amplitudes -- with post-Newtonian and gravitational self-force methods. During my PhD, my collaborators and I developed a way to calculate gravitational waveforms directly from on-shell scattering amplitudes. Since then, I have developed methods for translating results between scattering and bound Kerr orbits, including their gravitational waveforms, as well as a new effective field theory formulation of gravitational self-force for bound orbits. Overall, my research has involved international collaborations with more than forty researchers across Europe, North America and Asia.
 
-In 2026, I was awarded the prestigious [Royal Society University Research Fellowship](https://royalsociety.org/grants/university-research/) for my project *High-precision effective field theory for extreme-mass-ratio inspirals*. I am now building a research group at Southampton, with PhD students and postdocs working on these questions. My long-term vision is to build a unified framework that connects weak-field Post-Minkowskian and post-Newtonian theory with strong-field methods from the self-force approach, leading to improved waveform models for current (LIGO--Virgo--KAGRA) and future (LISA, ET and CE) gravitational-wave detectors.
+In 2026, I was awarded the prestigious [Royal Society University Research Fellowship](https://royalsociety.org/grants/university-research/) for my project *High-precision effective field theory for extreme-mass-ratio inspirals*. I am now building a research group at Southampton, with PhD students and postdocs working on these questions. My long-term vision is to build a unified framework that connects weak-field post-Minkowskian and post-Newtonian theory with strong-field methods from the self-force approach, leading to improved waveform models for current (LIGO--Virgo--KAGRA) and future (LISA, ET and CE) gravitational-wave detectors.
 
 ## Academic appointments
 
@@ -35,7 +35,7 @@ In 2026, I was awarded the prestigious [Royal Society University Research Fellow
     <td style="padding:0 0 2rem 0; font-size:16px;">
       <strong>PhD in Theoretical Particle Physics</strong>, Trinity College Dublin.<br>
       <strong>Supervisor:</strong> Prof. Ruth Britto.<br>
-      <strong>Thesis:</strong> <a href="http://www.tara.tcd.ie/handle/2262/98491"><em>Coherent states and classical radiative observables in the S-matrix formalism</em></a>.<br>
+      <strong>Thesis:</strong> <a href="https://www.tara.tcd.ie/items/184e9053-9f37-4a7f-b3e6-6b6928874b7f"><em>Coherent states and classical radiative observables in the S-matrix formalism</em></a>.<br>
       During my PhD, I won a competitive Marie-Curie International Training Network fellowship, <em>Scattering Amplitudes: from Geometry to Experiments</em> (SAGEX). The fellowship gave me research training through dedicated workshops and schools and a three-month internship at Wolfram Research, as well as training in scientific writing, presentation skills, STEM outreach, grant writing, time and project management, career development and good scientific practice.
     </td>
   </tr>
@@ -72,13 +72,13 @@ As of 8 December 2026, [INSPIRE–HEP](https://inspirehep.net/authors/1812058?ui
 
 ## International programmes and workshops
 
-I am excited about new applications of tools from particle physics to gravity, and I believe that people from different communities will need to work together to solve the binary problem. To work towards this, I helped start a series of meetings bringing together researchers working on scattering amplitudes, gravitational self-force and related approaches to binary dynamics.
+I helped start a series of meetings that began with workshops in Edinburgh and Southampton focused on scattering amplitudes and gravitational self-force, and has since grown to include post-Newtonian methods, effective-one-body theory, numerical relativity and data analysis.
 
 [Programmes and workshops](/programmes/){: .btn}
 
 ## Supervision and mentoring
 
-- **2024--ongoing — PhD co-supervisor: Emanuele Rosi**, Sapienza University of Rome. Co-supervision with Prof. Vittorio Del Duca. I proposed the initial project on ultra-relativistic scattering in gravity using scattering amplitudes. We meet weekly, and the collaboration has already led to two joint papers.
+- **2024--ongoing — PhD co-supervisor: Emanuele Rosi**, Sapienza University of Rome. Co-supervision with Prof. Vittorio Del Duca. I proposed the initial project on ultra-relativistic scattering in gravity using scattering amplitudes. We meet weekly, and our work has led to two joint papers ([arXiv:2511.11457](https://arxiv.org/abs/2511.11457), [arXiv:2601.21687](https://arxiv.org/abs/2601.21687)).
 - **2024 — MSc co-supervisor: Andrea de Simone**, Sapienza University of Rome. Six-month thesis on gravitational scattering amplitudes and the two-body problem.
 - **2024 — MSc co-supervisor: Damiano Barcaro**, Sapienza University of Rome. Six-month thesis: *Scattering waveforms for Kerr black holes from the soft expansion* [arXiv](https://arxiv.org/abs/2411.18632); subsequently began a PhD at Johannes Gutenberg University Mainz.
 - **2022 — MSc supervisor: Leixi Wang**, University of Edinburgh. Four-month thesis, *Classical spacetimes from amplitudes*; I proposed the project and supervised it to the end.
@@ -89,7 +89,7 @@ I have had the good fortune to visit many wonderful places around the world to p
 
 ## Teaching, service and memberships
 
-My teaching and tutoring spans high school, Master's and PhD levels, primarily in English. The full record is available on the [teaching page](/teaching/).
+My teaching and tutoring experience spans high school, Master's and PhD levels, primarily in English. The full record is available on the [teaching page](/teaching/).
 
 I have served as a journal referee since 2022 for *Journal of High Energy Physics*, *Physical Review D*, *Physical Review Letters*, *Journal of Cosmology and Astroparticle Physics* and *SciPost Physics*. I am a core member of the LISA Consortium and the Einstein Telescope Collaboration.
 
