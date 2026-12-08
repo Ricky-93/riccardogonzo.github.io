@@ -66,8 +66,6 @@ In 2026, I was awarded the prestigious [Royal Society University Research Fellow
 
 You can find my research papers, together with journal and arXiv links, on the publications page.
 
-As of 8 December 2026, [INSPIRE–HEP](https://inspirehep.net/authors/1812058?ui-citation-summary=true) lists 24 citable papers, with 1,310 citations and an *h*-index of 17.
-
 [Explore my publications](/publications/){: .btn}
 
 ## International programmes and workshops
@@ -92,8 +90,6 @@ I have had the good fortune to visit many wonderful places around the world to p
 My teaching and tutoring experience spans high school, Master's and PhD levels, primarily in English. The full record is available on the [teaching page](/teaching/).
 
 I have served as a journal referee since 2022 for *Journal of High Energy Physics*, *Physical Review D*, *Physical Review Letters*, *Journal of Cosmology and Astroparticle Physics* and *SciPost Physics*. I am a core member of the LISA Consortium and the Einstein Telescope Collaboration.
-
-I review grants for the Galileo Programme.
 
 ## Press and outreach
 
