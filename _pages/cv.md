@@ -93,7 +93,7 @@ My teaching and tutoring spans high-school, Master's and PhD levels, primarily i
 
 I have served as a journal referee since 2022 for *Journal of High Energy Physics*, *Physical Review D*, *Physical Review Letters*, *Journal of Cosmology and Astroparticle Physics* and *SciPost Physics*. I am a core member of the LISA Consortium and the Einstein Telescope Collaboration.
 
-I co-organise the [Gravity Seminar series at Southampton](https://www.southampton.ac.uk/stag/news/seminars/gravity/seminar-2026.page) and review grants for the Galileo Programme.
+I review grants for the Galileo Programme.
 
 ## Press and outreach
 
