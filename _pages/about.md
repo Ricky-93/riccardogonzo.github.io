@@ -26,7 +26,7 @@ Welcome! I am Riccardo Gonzo, a Royal Society University Research Fellow at the 
 <h3>Who I work with</h3>
 <p>I have had the privilege of working with some amazing people on many interesting topics in particle physics and gravity. The network below shows these collaborations: click on a person or paper for more information.</p>
 
- <iframe src="/collab_net/network.html" height="300" width="100%" style="border: none"></iframe>
+ <iframe src="/collab_net/network.html?v=032168b" height="300" width="100%" style="border: none"></iframe>
 
 <h3>Where my research takes me</h3>
 <p>I have had the good fortune to visit many wonderful places around the world to present my work. The markers show where I have given talks: click on them for more details.</p>

@@ -11,7 +11,7 @@ Over the years, I have had the privilege of working with some amazing people on 
 
 The network below shows the people I have worked with and the papers that came from these collaborations. Click on a person or paper for more information.
 
-<iframe src="/collab_net/network.html" height="300" width="100%" style="border: none"></iframe>
+<iframe src="/collab_net/network.html?v=032168b" height="300" width="100%" style="border: none"></iframe>
 
 {% assign publications = site.publications | sort: "date" | reverse %}
 
