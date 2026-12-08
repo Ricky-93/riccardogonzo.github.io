@@ -10,7 +10,7 @@ author_profile: true
 
 I am a theoretical physicist with over eight years of research experience spanning high-energy physics and general relativity. My work focuses on the analytical description of gravitational binary systems and their waveforms, combining particle-physics tools -- such as scattering amplitudes -- with post-Newtonian and gravitational self-force methods. During my PhD, I developed a direct link between on-shell scattering amplitudes and gravitational waveforms. Since then, I have developed methods for translating results between scattering and bound Kerr orbits, including their gravitational waveforms, as well as a new effective field theory formulation of gravitational self-force for bound orbits. Overall, my research has involved international collaborations with more than thirty researchers across Europe, North America and Asia.
 
-In 2026, I was awarded the prestigious [Royal Society University Research Fellowship](https://royalsociety.org/grants/university-research/) for my project *High-precision effective field theory for extreme-mass-ratio inspirals*. I am now building a research group at Southampton, with PhD students and postdocs working on these questions. My long-term vision is to build a unified framework that connects weak-field Post-Minkowskian and post-Newtonian theory with strong-field methods from the self-force approach, leading to improved waveform models for current (LIGO--Virgo--KAGRA) and future (LISA, ET and CE) gravitational-wave detectors.
+In 2026, I was awarded the prestigious [Royal Society University Research Fellowship](https://royalsociety.org/grants/university-research/) for my project *High-precision effective field theory for extreme-mass-ratio inspirals*. I am building a research group at Southampton and recruiting a [Royal Society-funded PhD student](https://hyperspace.uni-frankfurt.de/2026/11/13/phd-position-in-particle-and-gravitational-physics-southampton-uk/) to work on these questions. My long-term vision is to build a unified framework that connects weak-field Post-Minkowskian and post-Newtonian theory with strong-field methods from the self-force approach, leading to improved waveform models for current (LIGO--Virgo--KAGRA) and future (LISA, ET and CE) gravitational-wave detectors.
 
 ## Academic appointments
 
@@ -64,7 +64,7 @@ In 2026, I was awarded the prestigious [Royal Society University Research Fellow
 
 ## Publications and research impact
 
-You can find my research papers, together with journal and arXiv links, on the publications page.
+As of 8 December 2026, [INSPIRE–HEP](https://inspirehep.net/authors/1812058?ui-citation-summary=true) lists 24 citable papers, with 1,310 citations and an *h*-index of 17. My publications page includes links to the journal articles and preprints.
 
 [Explore my publications](/publications/){: .btn}
 
@@ -89,7 +89,7 @@ I have had the good fortune to visit many wonderful places around the world to p
 
 My teaching and tutoring spans high-school, Master's and PhD levels, primarily in English. The full record is available on the [teaching page](/teaching/).
 
-I have served as a journal referee since 2022 for *Journal of High Energy Physics*, *Physical Review D*, *Physical Review Letters*, *Journal of Cosmology and Astroparticle Physics* and *SciPost Physics*. I am a core member of the LISA Consortium and the Einstein Telescope Collaboration.
+I co-organise the [Gravity Seminar series at Southampton](https://www.southampton.ac.uk/stag/news/seminars/gravity/seminar-2026.page) and review grants for the Galileo Programme. I have served as a journal referee since 2022 for *Journal of High Energy Physics*, *Physical Review D*, *Physical Review Letters*, *Journal of Cosmology and Astroparticle Physics* and *SciPost Physics*. I am a core member of the LISA Consortium and the Einstein Telescope Collaboration.
 
 ## Press and outreach
 

@@ -11,6 +11,19 @@ Click on a marker on the map for details.
 
 <br><br><iframe src="/talkmap/talks_map.html" height="320" width="100%" style="border: none"></iframe><br><br>
 
+{% assign build_date = site.time | date: "%Y-%m-%d" %}
+{% assign forthcoming = site.data.forthcoming_talks | where_exp: "talk", "talk.end >= build_date" %}
+{% if forthcoming.size > 0 %}
+<h2>Forthcoming talks</h2>
+{% for talk in forthcoming %}
+  <article class="archive__item talk-item">
+    <h3 class="archive__item-title">{% if talk.url %}<a href="{{ talk.url }}">{{ talk.title }}</a>{% else %}{{ talk.title }}{% endif %}</h3>
+    <p class="archive__item-excerpt talk-meta"><strong>{{ talk.date }}</strong> · {{ talk.type }} · {{ talk.location }}</p>
+  </article>
+{% endfor %}
+<h2>Past talks</h2>
+{% endif %}
+
 {% for post in site.talks reversed %}
   {% include archive-single-talk.html %}
 {% endfor %}
