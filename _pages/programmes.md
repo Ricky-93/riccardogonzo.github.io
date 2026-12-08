@@ -13,6 +13,13 @@ I am very excited about new applications of particle-physics tools to gravity, a
 **GGI programme main coordinator and organiser** (with Béatrice Bonga, Rossella Gamba, Chris Kavanagh, Jan Plefka, Adam Pound and Piero Rettegno), *Synergies for Black-Hole Binaries: from Perturbative Techniques to Strong-Field Gravity*, Florence. Major international six-week programme, with five focused weeks and one conference week. The programme runs from 10 May to 18 June, with the conference from 31 May to 4 June.
 
 [Programme](https://www.ggi.infn.it/single-workshop.php?id=573){: .btn}
+[Conference](https://www.ggi.infn.it/single-workshop.php?id=574){: .btn}
+
+Applications for the [programme](https://www.ggi.infn.it/apply-ggi.php?id=573) and [conference](https://www.ggi.infn.it/apply-ggi.php?id=574) close on 31 January 2027.
+
+<figure class="programme-poster">
+  <a href="https://www.ggi.infn.it/gmtUpload/bee/posters/GGIposter.jpg"><img src="/images/programmes/ggi-2027.jpg" alt="Full-size poster for Synergies for Black-Hole Binaries at GGI, Florence, 10 May to 18 June 2027"></a>
+</figure>
 
 ### 2027 — ICTP-SAIFR / Principia, São Paulo
 
@@ -20,6 +27,12 @@ I am very excited about new applications of particle-physics tools to gravity, a
 
 [School](https://www.ictp-saifr.org/sarlw2027/){: .btn}
 [Workshop](https://www.ictp-saifr.org/warlw2027/){: .btn}
+
+Workshop applications close on 22 April 2027.
+
+<figure class="programme-poster">
+  <a href="/images/programmes/ictp-saifr-2027.pdf"><img src="/images/programmes/ictp-saifr-2027.jpg" alt="PDF poster for All Roads Lead to Waveforms, the June 2027 school and workshop in São Paulo"></a>
+</figure>
 
 ### 2026 — Nordita, Stockholm
 
