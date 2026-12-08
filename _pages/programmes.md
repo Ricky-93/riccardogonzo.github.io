@@ -15,7 +15,7 @@ I am very excited about new applications of particle-physics tools to gravity, a
 [Programme](https://www.ggi.infn.it/single-workshop.php?id=573){: .btn}
 [Conference](https://www.ggi.infn.it/single-workshop.php?id=574){: .btn}
 
-Applications for the [programme](https://www.ggi.infn.it/apply-ggi.php?id=573) and [conference](https://www.ggi.infn.it/apply-ggi.php?id=574) close on 31 January 2027.
+Applications for the programme and conference close on 31 January 2027.
 
 <figure class="programme-poster">
   <a href="https://www.ggi.infn.it/gmtUpload/bee/posters/GGIposter.jpg"><img src="/images/programmes/ggi-2027.jpg" alt="Full-size poster for Synergies for Black-Hole Binaries at GGI, Florence, 10 May to 18 June 2027"></a>
