@@ -12,8 +12,6 @@ I am a theoretical physicist with over eight years of research experience spanni
 
 In 2026, I was awarded the prestigious [Royal Society University Research Fellowship](https://royalsociety.org/grants/university-research/) for my project *High-precision effective field theory for extreme-mass-ratio inspirals*. I am now building a research group at Southampton, with PhD students and postdocs working on these questions. My long-term vision is to build a unified framework that connects weak-field Post-Minkowskian and post-Newtonian theory with strong-field methods from the self-force approach, leading to improved waveform models for current (LIGO--Virgo--KAGRA) and future (LISA, ET and CE) gravitational-wave detectors.
 
-I am recruiting a [Royal Society-funded PhD student](https://hyperspace.uni-frankfurt.de/2026/11/13/phd-position-in-particle-and-gravitational-physics-southampton-uk/).
-
 ## Academic appointments
 
 - **2026--ongoing — Royal Society University Research Fellow**, University of Southampton, Southampton.
