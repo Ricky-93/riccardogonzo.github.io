@@ -9,7 +9,7 @@ redirect_from:
   - /about.html
 ---
 
-Welcome! I am Riccardo Gonzo, a Royal Society University Research Fellow at the [University of Southampton](https://www.southampton.ac.uk/){:target="_blank"}<!--_-->. Previously, I was a postdoctoral researcher at the [Centre for Theoretical Physics, Queen Mary University of London](https://www.seresearch.qmul.ac.uk/cfp/){:target="_blank"}<!--_--> and the [Higgs Centre for Theoretical Physics, University of Edinburgh](https://www.ph.ed.ac.uk/higgs){:target="_blank"}<!--_-->. My research lies at the interface of high-energy physics and general relativity, with the goal of developing new analytical tools for modelling gravitational-wave signals from binary black hole systems.
+Welcome! I am Riccardo Gonzo, a Royal Society University Research Fellow at the [University of Southampton](https://www.southampton.ac.uk/){:target="_blank"}<!--_-->. Previously, I was a postdoctoral researcher at the [Centre for Theoretical Physics, Queen Mary University of London](https://www.seresearch.qmul.ac.uk/cfp/){:target="_blank"}<!--_--> and the [Higgs Centre for Theoretical Physics, University of Edinburgh](https://www.ph.ed.ac.uk/higgs){:target="_blank"}<!--_-->. My research lies at the interface of high-energy physics and general relativity, with the goal of developing new analytical tools for modelling gravitational waves from binary black holes.
 
 ## What I think about all day (and sometimes all night)
 
@@ -19,7 +19,7 @@ Welcome! I am Riccardo Gonzo, a Royal Society University Research Fellow at the 
 
 <p> Most of my time goes into understanding how gravity works when two black holes interact and spiral together. To tackle this, I combine modern tools from particle physics — such as scattering amplitudes — with traditional methods from general relativity, including the self-force expansion. My goal is to develop a unified analytic framework that describes binary dynamics across all regimes, from the weak-field inspiral to the strong-field merger and ringdown. </p>
 
-<p> In practice, this means developing theoretical models to describe gravitational waveforms, the signals detected by ground- and space-based interferometers, from LIGO–Virgo–KAGRA today to LISA and the Einstein Telescope in the future. I am particularly excited about how amplitude-based ideas can simplify calculations and uncover hidden structures in gravity, providing new ingredients for accurate waveform modelling and, ultimately, deeper insights into both fundamental physics and astrophysics. </p>
+<p> In practice, this means developing theoretical models to describe gravitational waveforms, the signals detected by interferometers on Earth and in space, from LIGO–Virgo–KAGRA today to LISA and the Einstein Telescope in the future. I am particularly excited about how amplitude-based ideas can simplify calculations and uncover hidden structures in gravity, providing new ingredients for accurate waveform modelling and, ultimately, deeper insights into both fundamental physics and astrophysics. </p>
 
 <!-- My works have been published in Physical Review X, Physical Review Letters, Proceedings of the National Academy of Sciences (PNAS), and Science Advances, among others. I have presented my work at several international conferences and workshops, -->
 

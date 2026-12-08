@@ -72,7 +72,7 @@ mathjax: true
 
 ## My Work at a Glance
 
-I am a theoretical physicist working at the interface of high-energy physics and general relativity. I study gravitational binary systems and their waveforms, combining particle-physics tools—especially scattering amplitudes—with post-Newtonian and gravitational self-force methods. During my PhD, I developed a direct link between on-shell scattering amplitudes and gravitational waveforms. Since then, I have worked on methods for translating results between scattering and bound motion in Kerr spacetime, including their gravitational waveforms, and on an effective field theory formulation of self-force for bound orbits.
+I am a theoretical physicist working at the interface of high-energy physics and general relativity. I study gravitational binary systems and their waveforms, combining tools from particle physics—especially scattering amplitudes—with post-Newtonian and gravitational self-force methods. During my PhD, my collaborators and I developed a way to calculate gravitational waveforms directly from on-shell scattering amplitudes. Since then, I have worked on methods for translating results between scattering and bound motion in Kerr spacetime, including their gravitational waveforms, and on an effective field theory formulation of self-force for bound orbits.
 
 In 2026, I was awarded the [Royal Society University Research Fellowship](https://royalsociety.org/grants/university-research/) for my project *High-precision effective field theory for extreme-mass-ratio inspirals*. At Southampton, I am now building a research group around these questions, with PhD students and postdocs. My long-term goal is to connect weak-field post-Minkowskian and post-Newtonian theory with strong-field self-force methods, and use that connection to improve waveform models for current (LIGO, Virgo and KAGRA) and future (LISA, ET and CE) detectors.
 
@@ -89,14 +89,14 @@ In 2026, I was awarded the [Royal Society University Research Fellowship](https:
 
   With T. Adamo and A. Ilderton, I formulated a classical Bethe–Salpeter framework connecting the analytic S-matrix to bound dynamics. In this framework, scattering waveforms can be analytically continued and resummed into periodic bound-state waveforms. The construction shows why resummation of the weak-field expansion is needed to recover orbital periodicity, and how gravitational self-force can provide a bridge between perturbative scattering data and bound motion. Along this line, with J. Lewis and A. Pound, we derived the “first law of black-hole scattering”, relating elapsed proper time in scattering to the Detweiler redshift for bound motion—a central gauge-invariant building block for waveform modelling. <br><br>
 
-  More recently, with G. Mogull, I have been developing a Magnus perturbation theory for bound orbits, building on the generating-functional approach and Dirac-bracket formalism developed for scattering. The idea is to expand the logarithm of the finite-time evolution operator, organising perturbation theory directly for periodic motion while keeping a clear link with scattering observables. This opens a promising new way of studying bound-orbit dynamics using tools from particle physics.
+  More recently, with G. Mogull, I have been developing a Magnus perturbation theory for bound orbits, building on the generating-functional approach and Dirac bracket formalism developed for scattering. The idea is to expand the logarithm of the finite-time evolution operator, organising perturbation theory directly for periodic motion while keeping a clear link with scattering observables. This opens a promising new way of studying the dynamics of bound orbits using tools from particle physics.
 </div>
 
 ## <span style="display: flex; align-items: center;">Self-Force Effective Field Theory: From Weak to Strong Field <span onclick="toggleVisibility('selforce')" style="cursor: pointer; display: inline-block; vertical-align: middle; margin-left: 5px;"><svg id="arrow-selforce" style="display: inline-block; transform: rotate(180deg); transition: transform 0.5s; vertical-align: middle; transform-origin: center; fill: #4A4E52;" xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24"><path d="M18.59 16.41L20 15l-8-8-8 8 1.41 1.41L12 9.83z"/></svg></span></span>
 <div id="selforce" style="max-height: 0px; overflow: hidden; transition: max-height 0.5s ease-out; text-align: left;">
   With D. Akpinar and V. del Duca, I constructed an effective field theory description of spinning black holes at first self-force order, deriving the effective action through quadratic order in spin and reformulating the equation for the metric perturbation in this framework. This revealed new spinning recoil operators and established a direct connection between weak-field post-Minkowskian calculations and strong-field self-force results. <br><br>
 
-  With L. Barack, B. Leather, O. Long and N. Warburton, I also developed a resummation of the energy loss that combines post-Minkowskian and post-Newtonian results with the known strong-field behaviour near the scattering–plunge separatrix, using information from the critical orbits. The agreement with numerical black-hole perturbation theory is encouraging, and I look forward to extending this strategy towards more accurate analytic models of fluxes and other observables for eccentric orbits.
+  With L. Barack, B. Leather, O. Long and N. Warburton, I also developed a resummation of the energy loss that combines post-Minkowskian and post-Newtonian results with the known strong-field behaviour near the scattering–plunge separatrix, using information from the critical orbits. The agreement with numerical black hole perturbation theory is encouraging, and I look forward to extending this strategy towards more accurate analytic models of fluxes and other observables for eccentric orbits.
 </div>
 
 ## Selected research results
@@ -104,11 +104,11 @@ In 2026, I was awarded the [Royal Society University Research Fellowship](https:
 <div class="research-results">
 
   <div class="research-result">
-    <img class="research-result-image" src="/images/research/critical_orbits_resummation.png" alt="Comparison of resummed energy-loss formulas with black-hole perturbation-theory data">
+    <img class="research-result-image" src="/images/research/critical_orbits_resummation.png" alt="Comparison of resummed energy-loss formulas with data from black hole perturbation theory">
     <div>
       <h3><a href="https://doi.org/10.1103/pxzz-dl2b" target="_blank" rel="noopener">Resummed energy loss in extreme-mass-ratio scattering using critical orbits</a></h3>
       <p class="research-result-meta">Leor Barack, <strong>Riccardo Gonzo</strong>, Benjamin Leather, Oliver Long, Niels Warburton &mdash; <em>Physical Review D</em> 113, 104042 (2026)</p>
-      <p class="research-result-description">Used the known strong-field divergence near the scattering–plunge separatrix to resum post-Minkowskian and post-Newtonian energy-loss results, and tested the formulas against numerical black-hole perturbation theory.</p>
+      <p class="research-result-description">Used the known strong-field divergence near the scattering–plunge separatrix to resum post-Minkowskian and post-Newtonian results for energy loss, and tested the formulas against numerical black hole perturbation theory.</p>
     </div>
   </div>
 

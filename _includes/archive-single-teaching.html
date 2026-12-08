@@ -8,8 +8,11 @@
   <p class="archive__item-excerpt teaching-meta">
     <strong>{{ post.date | date: "%Y" }}</strong> · {{ post.type }} · {{ post.venue }}
   </p>
-  {% if post.event_url %}
-    <p><a class="btn btn--small" href="{{ post.event_url }}" target="_blank" rel="noopener noreferrer">School webpage</a></p>
+  {% if post.event_url or post.lecture_notes_url %}
+    <p>
+      {% if post.event_url %}<a class="btn btn--small" href="{{ post.event_url }}" target="_blank" rel="noopener noreferrer">School webpage</a>{% endif %}
+      {% if post.lecture_notes_url %}<a class="btn btn--small" href="{{ post.lecture_notes_url }}" target="_blank" rel="noopener noreferrer">iPad notes</a>{% endif %}
+    </p>
   {% endif %}
   {% if post.excerpt %}<p>{{ post.excerpt }}</p>{% endif %}
 </article>
