@@ -4,7 +4,7 @@ permalink: /programmes/
 author_profile: true
 ---
 
-I am very excited about new applications of particle-physics tools to gravity, and I strongly believe that solving the binary-modelling problem will require different communities to work together. With this goal in mind, I helped start a series of meetings bringing together researchers working on scattering amplitudes, gravitational self-force and related approaches to binary dynamics. These meetings are extremely important to me: they provide a space to share methods and techniques, build long-lasting collaborations and tackle together the challenging problem of modelling binary systems and their gravitational-wave signals.
+I am very excited about new applications of particle-physics tools to gravity, and I strongly believe that solving the binary-modelling problem will require different communities to work together. With this goal in mind, I helped start a series of meetings that began with workshops in Edinburgh and Southampton focused on scattering amplitudes and gravitational self-force, and has since grown to include post-Newtonian methods, effective-one-body theory, numerical relativity and data analysis. These meetings are extremely important to me: they provide a space to share methods and techniques, build long-lasting collaborations and tackle together the challenging problem of modelling binary systems and their gravitational-wave signals.
 
 ## Programme series
 
