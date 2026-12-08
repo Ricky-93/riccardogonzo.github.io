@@ -10,13 +10,13 @@ I am very excited about new applications of particle-physics tools to gravity, a
 
 ### 2027 — GGI, Florence
 
-**GGI programme main coordinator and organiser** (with Béatrice Bonga, Rossella Gamba, Chris Kavanagh, Jan Plefka, Adam Pound and Piero Rettegno), *Synergies for Black-Hole Binaries: from Perturbative Techniques to Strong-Field Gravity*, Florence. A six-week programme from 10 May to 18 June, with five focus weeks and a conference from 31 May to 4 June.
+**GGI programme main coordinator and organiser** (with Béatrice Bonga, Rossella Gamba, Chris Kavanagh, Jan Plefka, Adam Pound and Piero Rettegno), *Synergies for Black-Hole Binaries: from Perturbative Techniques to Strong-Field Gravity*, Florence. Major international six-week programme, with five focused weeks and one conference week. The programme runs from 10 May to 18 June, with the conference from 31 May to 4 June.
 
 [Programme](https://www.ggi.infn.it/single-workshop.php?id=573){: .btn}
 
 ### 2027 — ICTP-SAIFR / Principia, São Paulo
 
-**ICTP-SAIFR programme organiser** (with Alexandre Le Tiec, Adam Pound, Chris Kavanagh and Riccardo Sturani), *All Roads Lead to Waveforms: GSF, PM, PN and All That*, São Paulo. The PhD school runs from 14 to 18 June, followed by the workshop from 21 to 25 June.
+**ICTP-SAIFR programme organiser** (with Alexandre Le Tiec, Adam Pound, Chris Kavanagh and Riccardo Sturani), *All Roads Lead to Waveforms: GSF, PM, PN and All That*, São Paulo. Two-week programme including a PhD school and a workshop. The PhD school runs from 14 to 18 June, followed by the workshop from 21 to 25 June.
 
 [School](https://www.ictp-saifr.org/sarlw2027/){: .btn}
 [Workshop](https://www.ictp-saifr.org/warlw2027/){: .btn}
@@ -54,7 +54,7 @@ I am very excited about new applications of particle-physics tools to gravity, a
 
 ## Other scientific organisation
 
-- **2026–ongoing — Co-organiser**, [Southampton Gravity Seminar series](https://www.southampton.ac.uk/stag/news/seminars/gravity/seminar-2026.page).
+- **2026--present — Co-organiser**, [Southampton Gravity Seminar series](https://www.southampton.ac.uk/stag/news/seminars/gravity/seminar-2026.page).
 - **2025--2026 — Local journal club organiser**, QMUL Centre for Theoretical Physics with regular biweekly meetings.
 - **2022--2023 — GRAMPA online seminar series organiser**, with biweekly meetings on scattering amplitudes and their applications to gravitational waves.
 - **2021 — SAGEX Amplitudes School organiser** (with Andrea Cristofoli, Stefano De Angelis, Gabriel Dian, Kays Haddad and Anne Spiering), Niels Bohr Institute, held in connection with the Amplitudes 2021 conference. I helped coordinate the lecturers and the school programme. <a href="https://indico.nbi.ku.dk/event/1530/">[school webpage]</a>
