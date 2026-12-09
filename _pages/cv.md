@@ -89,7 +89,7 @@ I have had the good fortune to visit many wonderful places around the world to p
 
 My teaching and tutoring experience spans high school, Master's and PhD levels, primarily in English. The full record is available on the [teaching page](/teaching/).
 
-I have served as a journal referee since 2022 for *Journal of High Energy Physics*, *Physical Review D*, *Physical Review Letters*, *Journal of Cosmology and Astroparticle Physics* and *SciPost Physics*. I am a core member of the LISA Consortium and the Einstein Telescope Collaboration. I am also an associate member of the Multiscale Self-Force Collaboration (M2F).
+I have served as a journal referee since 2022 for *Journal of High Energy Physics*, *Physical Review D*, *Physical Review Letters*, *Journal of Cosmology and Astroparticle Physics* and *SciPost Physics*. I am a core member of the LISA Consortium and the Einstein Telescope Collaboration. I am also an associate member of the [Multiscale Self-Force Collaboration (M2F)](https://www.self-force.org/members/).
 
 ## Press and outreach
 
