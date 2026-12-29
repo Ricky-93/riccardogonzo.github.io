@@ -20,10 +20,11 @@ In 2026, I was awarded the prestigious [Royal Society University Research Fellow
 
 ## Fellowships and research funding
 
+- **2026 — Anthropic AI for Science.** In-kind research support of up to US$7k (about £5.5k) in credits.
+- **2026 — ChatGPT for Academic Researchers (OpenAI).** One year of research access for six users.
 - **2026 — Royal Society University Research Fellowship.** Major eight-year fellowship; total programme value approximately £1.8 million. Host: University of Southampton. Project: *High-precision effective field theory for extreme-mass-ratio inspirals*.
 - **2019 — Marie Skłodowska-Curie ITN fellowship, SAGEX.** European Union Horizon 2020 fellowship, providing approximately £100k of personal fellowship support and advanced research and professional training over three years.
 - **2023--2026 — £140k in competitive funding for international programmes and workshops:** GGI six-week programme (£83.7k); ICTP-SAIFR two-week programme (£25k); Nordita two-week programme (£20.6k); and Higgs Centre workshop (£10.4k). I was main coordinator of the GGI and Nordita programmes and the Higgs Centre workshop, and co-organiser of the ICTP-SAIFR programme.
-- **2026 — Anthropic AI for Science.** In-kind research support of up to US$7k (about £5.5k) in credits.
 
 ## Education
 
